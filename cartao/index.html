@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mariana Campão · Fisioterapeuta · EvoluVita · Cartão digital</title>
+<meta name="description" content="Cartão digital de Mariana Alves Campão, fisioterapeuta da EvoluVita. Fisioterapia domiciliar para idosos em Balneário Camboriú, Camboriú e Itajaí (SC).">
+<meta name="theme-color" content="#3F332A">
+<link rel="canonical" href="https://evoluvita.vercel.app/cartao/">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="EvoluVita">
+<meta property="og:title" content="Mariana Campão · Fisioterapeuta · EvoluVita">
+<meta property="og:description" content="Fisioterapia domiciliar para idosos em Balneário Camboriú, Camboriú e Itajaí. Salve meu contato ou chame no WhatsApp.">
+<meta property="og:image" content="https://evoluvita.vercel.app/cartao/og-cartao.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo da EvoluVita ao lado da fisioterapeuta Mariana Campão, de jaleco azul">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://evoluvita.vercel.app/cartao/">
+<link rel="icon" type="image/png" href="/assets/brand/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cafe-escuro:#3F332A; --cafe:#6B5748; --taupe:#887B6C; --taupe-claro:#CFC5B8;
+    --marfim:#F3EFE7; --marfim-2:#EAE3D7; --branco-quente:#FBF9F5;
+    --marfim-suave:rgba(243,239,231,.74); --linha:rgba(207,197,184,.2);
+    --wa:#25D366; --wa-texto:#06301F; --estrela:#F4B400;
+  }
+  *{box-sizing:border-box;margin:0}
+  html{background:var(--cafe-escuro);-webkit-text-size-adjust:100%}
+  body{
+    min-height:100svh; color:var(--marfim); font:400 16px/1.55 Montserrat,system-ui,sans-serif;
+    background:
+      radial-gradient(120% 55% at 50% 0%, rgba(207,197,184,.16), transparent 62%),
+      var(--cafe-escuro);
+    display:flex; justify-content:center;
+    padding:max(24px, env(safe-area-inset-top)) 20px max(28px, env(safe-area-inset-bottom));
+  }
+  main{width:100%; max-width:400px; display:flex; flex-direction:column; align-items:center; text-align:center}
+
+  .logo{width:150px; height:auto; display:block; margin-bottom:18px}
+
+  .capa{
+    position:relative; width:100%; aspect-ratio:4/5; border-radius:24px; overflow:hidden;
+    box-shadow:0 24px 60px -20px rgba(0,0,0,.6), 0 0 0 1px var(--linha);
+  }
+  .capa img{width:100%; height:100%; object-fit:cover; object-position:50% 12%; display:block}
+  .capa::after{
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(to bottom, transparent 58%, rgba(63,51,42,.82) 86%, var(--cafe-escuro) 100%);
+  }
+
+  h1{font:500 40px/1.08 "Cormorant Garamond",Georgia,serif; margin-top:-54px; position:relative; z-index:1; text-shadow:0 2px 16px rgba(0,0,0,.45)}
+  h1 em{font-style:italic; color:var(--taupe-claro)}
+  .cargo{margin-top:8px; font-size:12px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--taupe-claro)}
+  .resumo{margin-top:14px; color:var(--marfim-suave); font-size:15px; max-width:32ch; text-wrap:balance}
+
+  .acoes{width:100%; display:grid; gap:12px; margin-top:26px}
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:10px; min-height:54px; padding:0 20px; min-width:0;
+    border-radius:14px; font:600 15px/1.2 Montserrat,sans-serif; text-decoration:none; text-align:center; cursor:pointer;
+    border:1px solid var(--linha); background:rgba(243,239,231,.05); color:var(--marfim);
+    transition:transform .15s ease, background-color .2s ease, border-color .2s ease;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:20px; height:20px; flex:none}
+  .btn-wa{background:var(--wa); color:var(--wa-texto); border-color:transparent; font-size:16px}
+  .btn-salvar{background:var(--marfim); color:var(--cafe-escuro); border-color:transparent}
+  .linha2{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+
+  .btn-google{
+    position:relative; overflow:hidden; isolation:isolate;
+    flex-direction:column; gap:6px; min-height:86px; padding:14px 20px; border-radius:18px;
+    background:linear-gradient(135deg, var(--branco-quente) 0%, var(--marfim) 55%, var(--marfim-2) 100%);
+    color:var(--cafe-escuro); border:2px solid var(--estrela); font-size:18px;
+    box-shadow:0 0 0 0 rgba(244,180,0,.55), 0 10px 28px -10px rgba(244,180,0,.55);
+  }
+  .btn-google .estrelas{display:flex; gap:4px}
+  .btn-google .estrelas svg{width:22px; height:22px; color:var(--estrela); filter:drop-shadow(0 1px 1px rgba(107,87,72,.35))}
+  .btn-google .sub{font-size:13px; font-weight:500; color:var(--cafe)}
+  .btn-google::before{
+    content:""; position:absolute; inset:-2px; z-index:-1; pointer-events:none;
+    background:linear-gradient(110deg, transparent 30%, rgba(255,255,255,.85) 48%, transparent 66%);
+    transform:translateX(-120%);
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .btn-google{animation:pulso 1.8s ease-out infinite}
+    .btn-google::before{animation:brilho 2.6s ease-in-out infinite}
+    .btn-google .estrelas svg{animation:pisca 1.8s ease-in-out infinite}
+    .btn-google .estrelas svg:nth-child(2){animation-delay:.12s}
+    .btn-google .estrelas svg:nth-child(3){animation-delay:.24s}
+    .btn-google .estrelas svg:nth-child(4){animation-delay:.36s}
+    .btn-google .estrelas svg:nth-child(5){animation-delay:.48s}
+  }
+  @keyframes pulso{
+    0%{box-shadow:0 0 0 0 rgba(244,180,0,.6), 0 10px 28px -10px rgba(244,180,0,.55)}
+    70%{box-shadow:0 0 0 14px rgba(244,180,0,0), 0 10px 28px -10px rgba(244,180,0,.55)}
+    100%{box-shadow:0 0 0 0 rgba(244,180,0,0), 0 10px 28px -10px rgba(244,180,0,.55)}
+  }
+  @keyframes brilho{0%,45%{transform:translateX(-120%)} 100%{transform:translateX(120%)}}
+  @keyframes pisca{0%,100%{transform:scale(1)} 30%{transform:scale(1.28) rotate(-8deg)} 55%{transform:scale(1)}}
+
+  @media (hover:hover){
+    .btn:hover{border-color:rgba(207,197,184,.45); background:rgba(243,239,231,.1)}
+    .btn-wa:hover{background:#3BE07A}
+    .btn-salvar:hover{background:var(--branco-quente)}
+    .btn-google:hover{background:linear-gradient(135deg, #FFFFFF 0%, var(--branco-quente) 55%, var(--marfim) 100%); border-color:var(--estrela)}
+  }
+  .btn:focus-visible{outline:2px solid var(--taupe-claro); outline-offset:3px}
+
+  .info{width:100%; margin-top:28px; border-top:1px solid var(--linha); padding-top:20px; display:grid; gap:12px; text-align:left}
+  .info div{display:flex; gap:12px; align-items:flex-start; color:var(--marfim-suave); font-size:14px}
+  .info svg{width:18px; height:18px; flex:none; margin-top:2px; color:var(--taupe-claro)}
+  .info strong{color:var(--marfim); font-weight:500}
+
+  details{width:100%; margin-top:24px}
+  summary{list-style:none; cursor:pointer; color:var(--taupe-claro); font-weight:600; font-size:13px; letter-spacing:.08em; text-transform:uppercase; padding:8px}
+  summary::-webkit-details-marker{display:none}
+  .qr{margin:12px auto 0; width:200px; padding:16px; background:var(--branco-quente); border-radius:16px}
+  .qr img{display:block; width:100%; height:auto}
+  .qr-txt{margin-top:10px; font-size:13px; color:var(--marfim-suave)}
+
+  footer{margin-top:28px; font-size:12px; color:rgba(243,239,231,.45)}
+  footer a{color:inherit}
+
+  @media (prefers-reduced-motion:no-preference){
+    main > *{animation:sobe .6s cubic-bezier(.2,.7,.2,1) both}
+    main > *:nth-child(2){animation-delay:.05s} main > *:nth-child(3){animation-delay:.1s}
+    main > *:nth-child(4){animation-delay:.14s} main > *:nth-child(5){animation-delay:.18s}
+    main > *:nth-child(n+6){animation-delay:.22s}
+    @keyframes sobe{from{opacity:0; transform:translateY(10px)}}
+  }
+  @media (max-width:340px){
+    body{padding-left:12px; padding-right:12px}
+    .btn{padding:0 10px; font-size:14px; gap:8px}
+    .linha2{gap:8px}
+    h1{font-size:34px}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5 5.1-1.34A9.9 9.9 0 1 0 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.03.8.8-2.95-.2-.31a8.23 8.23 0 1 1 6.92 3.79Zm4.51-6.16c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.55 11 11 0 0 0 4.22 3.73c1.57.68 2.19.74 2.98.62.48-.07 1.46-.6 1.67-1.18.2-.58.2-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 8a7 7 0 0 1 14 0M19 4v4m2-2h-4"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></g></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 15V3m0 0L8 7m4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Zm0-9a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+</svg>
+
+<main>
+  <img class="logo" src="/assets/brand/logo-evoluvita-light-300.webp" alt="EvoluVita" width="150" height="95">
+
+  <div class="capa">
+    <img src="/assets/img/mariana-jaleco-800.webp" srcset="/assets/img/mariana-jaleco-800.webp 800w, /assets/img/mariana-jaleco-1152.webp 1152w" sizes="(max-width:440px) 92vw, 400px"
+         alt="Mariana Campão, fisioterapeuta, de jaleco azul da EvoluVita" width="800" height="1067" fetchpriority="high">
+  </div>
+
+  <h1>Mariana <em>Campão</em></h1>
+  <p class="cargo">Fisioterapeuta · CREFITO-10 187677</p>
+  <p class="resumo">Fisioterapia especializada no envelhecimento, no conforto da casa do seu familiar.</p>
+
+  <div class="acoes">
+    <a class="btn btn-wa" href="https://wa.me/5547992521039?text=Ol%C3%A1%2C%20Mariana!%20Vim%20pelo%20seu%20cart%C3%A3o%20digital%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20fisioterapia%20domiciliar."
+       target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
+    <a class="btn btn-salvar" href="/cartao/mariana-campao.vcf" download="Mariana Campão - EvoluVita.vcf"><svg aria-hidden="true"><use href="#i-user"/></svg>Salvar contato</a>
+    <div class="linha2">
+      <a class="btn" href="https://www.instagram.com/evoluvitafisio/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-insta"/></svg>Instagram</a>
+      <a class="btn" href="/"><svg aria-hidden="true"><use href="#i-web"/></svg>Site</a>
+    </div>
+    <!-- Link oficial de avaliação do Perfil da Empresa no Google (Solicitar avaliações) -->
+    <a class="btn btn-google" href="https://g.page/r/CTdkZkg1bdtVEBM/review" target="_blank" rel="noopener">
+      <span class="estrelas" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+      <span>Avaliar no Google</span>
+      <span class="sub">Sua opinião ajuda outras famílias</span>
+    </a>
+    <button class="btn" type="button" id="compartilhar"><svg aria-hidden="true"><use href="#i-share"/></svg><span>Compartilhar cartão</span></button>
+  </div>
+
+  <div class="info">
+    <div><svg aria-hidden="true"><use href="#i-phone"/></svg><span><strong>(47) 99252-1039</strong> · WhatsApp e ligação</span></div>
+    <div><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Atendimento <strong>em domicílio</strong> em Balneário Camboriú, Camboriú e Itajaí</span></div>
+    <div><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Segunda a sexta, <strong>8h30 às 18h</strong>, com horário agendado</span></div>
+  </div>
+
+  <details>
+    <summary>Mostrar QR code</summary>
+    <div class="qr"><img src="/cartao/qr.svg" alt="QR code que abre este cartão digital" width="168" height="168"></div>
+    <p class="qr-txt">Aponte a câmera do celular para abrir este cartão.</p>
+  </details>
+
+  <footer>EvoluVita · Fisioterapia especializada no envelhecimento · <a href="/">evoluvita.vercel.app</a></footer>
+</main>
+
+<script>
+  document.getElementById('compartilhar').addEventListener('click', async (e) => {
+    const url = 'https://evoluvita.vercel.app/cartao/';
+    const dados = { title: 'Mariana Campão · Fisioterapeuta · EvoluVita', text: 'Cartão digital da Mariana Campão, fisioterapeuta da EvoluVita:', url };
+    if (navigator.share) { try { await navigator.share(dados); } catch (_) {} return; }
+    const rotulo = e.currentTarget.querySelector('span');
+    try {
+      await navigator.clipboard.writeText(url);
+      const t = rotulo.textContent;
+      rotulo.textContent = 'Link copiado!';
+      setTimeout(() => rotulo.textContent = t, 2000);
+    } catch (_) { location.href = 'https://wa.me/?text=' + encodeURIComponent(dados.text + ' ' + url); }
+  });
+</script>
+</body>
+</html>

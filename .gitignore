@@ -16,3 +16,6 @@ node_modules/
 
 # imagens de trabalho (originais) dentro de assets
 assets/**/*.jpg
+
+# imagens para o Perfil da Empresa no Google (upload manual)
+/google-perfil/
