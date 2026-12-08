@@ -14,6 +14,11 @@ Painel: https://business.google.com/locations
 - [x] 11 serviços com descrição (Reabilitação pós-cirúrgica + os 10 personalizados)
 - [x] Nome → **"EvoluVita - Fisioterapia domiciliar em Balneário Camboriú e Itajaí"** (decisão do usuário em 08/12/2026, copiando o padrão do Sabin e dos concorrentes locais, como ATIVAIDOSO e "Fisioterapia Domiciliar em Balneário Camboriú"). Risco conhecido: cidade no nome vai contra a regra do Google, e uma denúncia pode tirar a cidade do nome ou suspender o perfil. Se der problema, voltar para "EvoluVita - Fisioterapia especializada no envelhecimento" (nome do logo).
 - Ranking em 08/12/2026 (medido de Cascavel-PR): não aparece no Maps em nenhuma busca (fisioterapia domiciliar BC/Camboriú/Itajaí, fisioterapia para idosos BC, fisioterapeuta BC). 1ª colocada: Thaís Cândido, 176 avaliações. Medir de novo em ~2 semanas.
+- Ranking em 08/12/2026 (medido com o mapa centrado em BC -26.9906,-48.6350 e em Itajaí -26.9078,-48.6619, zoom 14, logado na conta dona do perfil), já com o nome novo e as alterações feitas no mesmo dia: **não aparece** em nenhuma das 10 buscas, olhando a lista inteira (até 120 resultados).
+  - BC: fisioterapia domiciliar (56 resultados), fisioterapia para idosos (96), fisioterapia domiciliar para idosos (120), fisioterapeuta domiciliar (120), fisioterapia domiciliar Balneário Camboriú (29). 1ª em 4 delas: Fisioterapia Domiciliar Dra. Larissa Flores.
+  - Itajaí: fisioterapia domiciliar (116), fisioterapia para idosos (96), fisioterapia domiciliar para idosos (76), fisioterapeuta domiciliar (120), fisioterapia domiciliar Itajaí (23). 1ª mais frequente: Fisioterapia Neuro Domiciliar - Nathalia Franco.
+  - Buscando "EvoluVita" no Maps o perfil aparece (3º, com o nome novo), então ele está ativo; só ainda não ranqueia por serviço.
+  - Medir de novo pelo mesmo método por volta de 22/12/2026 para ter o "depois"
 - [x] Pagamentos: crédito e débito = sim, "somente dinheiro" = não. O Google não tem campo de Pix → Pix vai na descrição ("Particular (Pix ou cartão)")
 - [x] Acamados confirmado pela Mariana: na descrição (746/750) + serviço novo "Fisioterapia para idosos acamados"
 - [x] Logo (01) e capa (02) enviados; galeria já tinha 8 fotos de atendimento
@@ -100,7 +105,7 @@ O que as pessoas realmente digitam, e onde cada termo entra no perfil:
 
 **O que realmente coloca em 1º no mapa** (nesta ordem): 1) categoria certa, 2) proximidade de quem busca (não dá pra controlar), 3) **quantidade e frequência de avaliações com texto**, 4) palavras-chave na descrição, serviços, postagens e **nas respostas às avaliações**, 5) fotos e postagens frequentes. Ninguém garante o 1º lugar, mas perfil completo + avaliações toda semana é o que mais pesa.
 
-**Não fazer:** colocar palavra-chave no nome ("EvoluVita Fisioterapia Domiciliar Idosos BC") — dá ranking por umas semanas e depois o Google suspende o perfil. O Google também encerrou a seção "Perguntas e respostas" do perfil; as perguntas mais buscadas vão nas **postagens** e no FAQ do site.
+**Não fazer:** colocar palavra-chave no nome ("EvoluVita Fisioterapia Domiciliar Idosos BC") — as diretrizes do Google dizem que informação desnecessária no nome pode levar à suspensão do perfil. O Google também encerrou a seção "Perguntas e respostas" do perfil; as perguntas mais buscadas vão nas **postagens** e no FAQ do site.
 
 ## Descrição (cole como está, 725 de 750 caracteres)
 
@@ -143,3 +148,24 @@ A EvoluVita oferece fisioterapia domiciliar especializada em idosos, em Balneár
 O atendimento inicia com uma avaliação em casa. A partir dela, definimos um plano de cuidado voltado ao que importa na rotina do idoso: recuperar o movimento, levantar da cadeira, caminhar com mais segurança, manter a independência nas atividade do dia a dia e ter mais qualidade de vida.
 Acompanhamos a evolução e orientamos a família ao longo do atendimento.
 ```
+
+## Pedir avaliação pelo WhatsApp (depois do atendimento)
+
+Link curto: **https://evoluvita.vercel.app/avaliar** → abre direto a tela de avaliação do Google (redirect no vercel.json para https://g.page/r/CTdkZkg1bdtVEBM/review).
+
+Envio rápido (abre o WhatsApp com a mensagem pronta; a Mariana só escolhe o contato):
+https://wa.me/?text=Ol%C3%A1%21%20Aqui%20%C3%A9%20a%20Mariana%2C%20da%20EvoluVita.%20Muito%20obrigada%20pela%20confian%C3%A7a%20no%20atendimento.%0A%0ASe%20puder%2C%20deixe%20sua%20avalia%C3%A7%C3%A3o%20no%20Google.%20Leva%20menos%20de%201%20minuto%20e%20ajuda%20outras%20fam%C3%ADlias%20a%20encontrarem%20a%20fisioterapia%20domiciliar%3A%0Ahttps%3A//evoluvita.vercel.app/avaliar%0A%0AObrigada%21
+
+Mensagem para o paciente:
+> Olá, [nome]! Aqui é a Mariana, da EvoluVita. Muito obrigada pela confiança no atendimento.
+> Se puder, deixe sua avaliação no Google. Leva menos de 1 minuto e ajuda outras famílias a encontrarem a fisioterapia domiciliar:
+> https://evoluvita.vercel.app/avaliar
+> Obrigada!
+
+Mensagem para o familiar:
+> Olá, [nome]! Aqui é a Mariana, da EvoluVita. Obrigada por confiar em mim para cuidar do(a) [nome do paciente].
+> Se puder, conte no Google como está sendo a experiência de vocês. Leva menos de 1 minuto e ajuda outras famílias que estão procurando fisioterapia em casa:
+> https://evoluvita.vercel.app/avaliar
+> Muito obrigada!
+
+Regras do Google: pode pedir avaliação, mas não pode oferecer nada em troca nem escrever o texto pela pessoa.
