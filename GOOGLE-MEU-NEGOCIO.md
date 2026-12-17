@@ -9,7 +9,7 @@ Painel: https://business.google.com/locations
 - [x] Categoria principal **Fisioterapeuta** + extra "Serviços de cuidados para idosos" (não usei "Clínica de fisioterapia": não há consultório)
 - [x] Horário seg–sex 08:30–18:00, sáb/dom fechado
 - [x] Data de abertura 12/04/2024
-- [x] Chat WhatsApp https://wa.me/5547992521039 · Site https://evoluvita.vercel.app/ · Instagram @evoluvitafisio (o site segue com o Instagram pessoal, decisão do usuário)
+- [x] Chat WhatsApp https://wa.me/5547992521039 · Site https://www.evoluvitafisio.com.br/ · Instagram @evoluvitafisio (o site segue com o Instagram pessoal, decisão do usuário)
 - [x] Atributos: empresa de empreendedoras, idioma português, necessário agendamento
 - [x] 11 serviços com descrição (Reabilitação pós-cirúrgica + os 10 personalizados)
 - [x] Nome → **"EvoluVita - Fisioterapia domiciliar em Balneário Camboriú e Itajaí"** (decisão do usuário em 08/12/2026, copiando o padrão do Sabin e dos concorrentes locais, como ATIVAIDOSO e "Fisioterapia Domiciliar em Balneário Camboriú"). Risco conhecido: cidade no nome vai contra a regra do Google, e uma denúncia pode tirar a cidade do nome ou suspender o perfil. Se der problema, voltar para "EvoluVita - Fisioterapia especializada no envelhecimento" (nome do logo).
@@ -34,7 +34,7 @@ O perfil já existe e está verificado ("Você gerencia este Perfil da Empresa")
 | Nome: "Evoluvita - Fisioterapia especializada no envelhecimento" | `EvoluVita Fisioterapia` | V maiúsculo (manual) e sem slogan no nome (regra do Google) |
 | Categoria: "Serviços de cuidados para idosos" | principal **Fisioterapeuta** | é o fator nº 1 do ranking; "cuidados para idosos" concorre com cuidadoras e casas de repouso, não com fisioterapia |
 | Horário: fecha 19:00 | seg a sex 08:30–18:00 | informado pela Mariana |
-| Site: vazio ("Adicionar website") | https://evoluvita.vercel.app | |
+| Site: vazio ("Adicionar website") | https://www.evoluvitafisio.com.br/ | |
 | Instagram: evoluvitafisio | manter | é o Instagram da empresa; o site ainda aponta para @marianacampao (trocar no site) |
 
 ## Regras que valem para tudo (do Manual da Marca)
@@ -56,7 +56,7 @@ O perfil já existe e está verificado ("Você gerencia este Perfil da Empresa")
 | 5 | Área de serviço | Balneário Camboriú, SC · Camboriú, SC · Itajaí, SC |
 | 6 | Telefone | (47) 99252-1039 |
 | 7 | WhatsApp / chat | (47) 99252-1039, se o painel oferecer |
-| 8 | Site | https://evoluvita.vercel.app |
+| 8 | Site | https://www.evoluvitafisio.com.br/ |
 | 9 | Link de agendamento | https://wa.me/5547992521039 |
 | 10 | Descrição | texto abaixo |
 | 11 | Serviços | 8 serviços abaixo |
@@ -151,21 +151,21 @@ Acompanhamos a evolução e orientamos a família ao longo do atendimento.
 
 ## Pedir avaliação pelo WhatsApp (depois do atendimento)
 
-Link curto: **https://evoluvita.vercel.app/avaliar** → abre direto a tela de avaliação do Google (redirect no vercel.json para https://g.page/r/CTdkZkg1bdtVEBM/review).
+Link curto: **https://evoluvitafisio.com.br/avaliar** → abre direto a tela de avaliação do Google (redirect no vercel.json para https://g.page/r/CTdkZkg1bdtVEBM/review).
 
 Envio rápido (abre o WhatsApp com a mensagem pronta; a Mariana só escolhe o contato):
-https://wa.me/?text=Ol%C3%A1%21%20Aqui%20%C3%A9%20a%20Mariana%2C%20da%20EvoluVita.%20Muito%20obrigada%20pela%20confian%C3%A7a%20no%20atendimento.%0A%0ASe%20puder%2C%20deixe%20sua%20avalia%C3%A7%C3%A3o%20no%20Google.%20Leva%20menos%20de%201%20minuto%20e%20ajuda%20outras%20fam%C3%ADlias%20a%20encontrarem%20a%20fisioterapia%20domiciliar%3A%0Ahttps%3A//evoluvita.vercel.app/avaliar%0A%0AObrigada%21
+https://wa.me/?text=Ol%C3%A1%21%20Aqui%20%C3%A9%20a%20Mariana%2C%20da%20EvoluVita.%20Muito%20obrigada%20pela%20confian%C3%A7a%20no%20atendimento.%0A%0ASe%20puder%2C%20deixe%20sua%20avalia%C3%A7%C3%A3o%20no%20Google.%20Leva%20menos%20de%201%20minuto%20e%20ajuda%20outras%20fam%C3%ADlias%20a%20encontrarem%20a%20fisioterapia%20domiciliar%3A%0Ahttps%3A//evoluvitafisio.com.br/avaliar%0A%0AObrigada%21
 
 Mensagem para o paciente:
 > Olá, [nome]! Aqui é a Mariana, da EvoluVita. Muito obrigada pela confiança no atendimento.
 > Se puder, deixe sua avaliação no Google. Leva menos de 1 minuto e ajuda outras famílias a encontrarem a fisioterapia domiciliar:
-> https://evoluvita.vercel.app/avaliar
+> https://evoluvitafisio.com.br/avaliar
 > Obrigada!
 
 Mensagem para o familiar:
 > Olá, [nome]! Aqui é a Mariana, da EvoluVita. Obrigada por confiar em mim para cuidar do(a) [nome do paciente].
 > Se puder, conte no Google como está sendo a experiência de vocês. Leva menos de 1 minuto e ajuda outras famílias que estão procurando fisioterapia em casa:
-> https://evoluvita.vercel.app/avaliar
+> https://evoluvitafisio.com.br/avaliar
 > Muito obrigada!
 
 Regras do Google: pode pedir avaliação, mas não pode oferecer nada em troca nem escrever o texto pela pessoa.
